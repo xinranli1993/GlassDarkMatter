@@ -17,7 +17,7 @@ The files in `reference_figures/` are unchanged copies of the nine final computa
 ## 1. Layout
 
 ```text
-figure_code/
+GlassDarkMatter/
 ├── generate_all_figures.py     ← single executable, runs every figure sequentially
 ├── validate_generated.py       ← checks outputs and numerical invariants, writes VALIDATION.md
 ├── requirements.txt
@@ -25,7 +25,7 @@ figure_code/
 ├── reference_figures/          ← unchanged copies of the final manuscript figures (Figs. 2,3,5–11)
 ├── src/                        ← final figure scripts and shared model modules (flat, no per-figure folders)
 ├── data/                       ← shared scientific inputs and frozen upstream outputs used by the rerun
-├── upstream_sources/           ← original author notebooks/scripts and MC build/support files
+├── upstream_sources/           ← original author notebooks/scripts and upstream MC driver/analysis files
 └── outputs/                    ← PDF/PNG/data produced by the stored validation rerun
 ```
 
@@ -34,7 +34,6 @@ figure_code/
 Tested with **Windows 64-bit, CPython 3.12.14**, NumPy 2.5.5, SciPy 1.18.1, Matplotlib 3.11.2, PyMuPDF 2.2 (the first three environments used by the original scripts; PyMuPDF only reads PDFs for validation).
 
 ```powershell
-cd figure_code
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe generate_all_figures.py
@@ -89,7 +88,7 @@ The validation is an execution-level and numerical-invariant check, not a claim 
 
 ## 7. Reproducibility and change log
 
-- All local paths inside the package are relative to `figure_code/`; no original workspace path or network access is needed for the default run.
+- All local paths inside the package are relative to the repository root; no original workspace path or network access is needed for the default run.
 - The path constants in the packaged copies of `nbmodel.py`, `v32model.py`, `thin_film.py` point to the unified `data/` tree. Physics code is unchanged from the validated V3.2 implementation.
 - `upstream_sources/` is a curated source archive, not part of the default `src/` import path.
 - The unified package is the public code snapshot prepared for this repository.
