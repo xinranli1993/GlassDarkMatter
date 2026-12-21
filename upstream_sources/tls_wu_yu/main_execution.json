@@ -1,0 +1,30 @@
+{
+  "notebook": "main.ipynb",
+  "executed_cell_indices": [
+    0,
+    7,
+    27,
+    29,
+    30,
+    31,
+    32,
+    35,
+    38,
+    39,
+    40,
+    41,
+    42,
+    44,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "success": true,
+  "runner": "in-process IPython; matplotlib Agg; no network kernel"
+}

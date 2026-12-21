@@ -1,0 +1,8 @@
+{
+  "nitride_equal_rate_energy_meV": 70.82701984709267,
+  "old_energy_meV": 100.0,
+  "rate_events_per_eV_ms_ug": 2.7269144739443e-10,
+  "waiting_time": "1 year",
+  "model": "wu_yu_midpoint_v1",
+  "comparison": "existing archived curve versus refined Wu--Yu calculation"
+}

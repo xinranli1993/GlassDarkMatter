@@ -1,0 +1,113 @@
+{
+  "notebook_original_archived": "upstream_sources/diffusion/DiffusionSim.ipynb",
+  "implementation": "NumPy vectorization over particles of the exact scattering/boundary/collection/decay model in the original notebook",
+  "original_notebook_recorded_seconds_sum": 22821.73,
+  "workers": 6,
+  "n_particles_per_run": 1000,
+  "lengths_mm": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "source_positions": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "seed_base": 20261220,
+  "seed_rule": "seed_base + length_index*5 + location_index",
+  "elapsed_seconds_total": 135.15687561035156,
+  "signals": [
+    [
+      [
+        922,
+        54
+      ],
+      [
+        810,
+        168
+      ],
+      [
+        709,
+        265
+      ],
+      [
+        619,
+        364
+      ],
+      [
+        510,
+        468
+      ]
+    ],
+    [
+      [
+        898,
+        68
+      ],
+      [
+        786,
+        173
+      ],
+      [
+        682,
+        279
+      ],
+      [
+        576,
+        386
+      ],
+      [
+        464,
+        496
+      ]
+    ],
+    [
+      [
+        886,
+        79
+      ],
+      [
+        789,
+        164
+      ],
+      [
+        662,
+        269
+      ],
+      [
+        558,
+        359
+      ],
+      [
+        477,
+        453
+      ]
+    ],
+    [
+      [
+        865,
+        76
+      ],
+      [
+        753,
+        172
+      ],
+      [
+        622,
+        253
+      ],
+      [
+        552,
+        332
+      ],
+      [
+        426,
+        463
+      ]
+    ]
+  ]
+}

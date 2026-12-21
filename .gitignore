@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.mpl/
+outputs/logs/
+outputs/run_status.json
+outputs/.fig05_workers/

@@ -1,0 +1,598 @@
+{
+  "checks": {
+    "Fig. 2": {
+      "generated": "outputs\\thin_film_correction.pdf",
+      "reference": "reference_figures/thin_film_correction.pdf",
+      "pass": true,
+      "notes": [],
+      "generated_bytes": 21084,
+      "generated_sha256": "cd9b61ed1ec3f8f18a7179d2031da12e2d0b1adddfe9f87bd0ff239a618708ee",
+      "generated_pages": 1,
+      "reference_bytes": 265576,
+      "reference_sha256": "9f8d81c3b3baf00cf3c2f1f8727bfcdbae370abb79c50d02fabb07bb2ab8ae41",
+      "reference_pages": 1,
+      "byte_identical": false
+    },
+    "Fig. 3": {
+      "generated": "outputs\\SiO2_characteristic_timescales_L1mm.pdf",
+      "reference": "reference_figures/SiO2_characteristic_timescales_L1mm.pdf",
+      "pass": true,
+      "notes": [],
+      "generated_bytes": 26003,
+      "generated_sha256": "e768aaa574d3277e00d56e47b7d7e4ffc55d5e1430fa50d68293294ec06d9c3e",
+      "generated_pages": 1,
+      "reference_bytes": 169633,
+      "reference_sha256": "8e44ba120b96cf6c00e5392bacf723f5e8b8351f565a3968b964f2bbdf6107d7",
+      "reference_pages": 1,
+      "byte_identical": false
+    },
+    "Fig. 5": {
+      "generated": "outputs\\strip_length.pdf",
+      "reference": "reference_figures/strip_length.pdf",
+      "pass": true,
+      "notes": [],
+      "generated_bytes": 13125,
+      "generated_sha256": "ffa0c18499643361962311a1b38dc4518f557577601d973453fed75089f73b15",
+      "generated_pages": 1,
+      "reference_bytes": 14248,
+      "reference_sha256": "e89cad65b7b6e91248d1ce6c686d57a2387ece2792255126bbc756acec988924",
+      "reference_pages": 1,
+      "byte_identical": false,
+      "numerical_check": {
+        "published_counts": [
+          [
+            [
+              913,
+              71
+            ],
+            [
+              807,
+              167
+            ],
+            [
+              710,
+              265
+            ],
+            [
+              571,
+              396
+            ],
+            [
+              470,
+              503
+            ]
+          ],
+          [
+            [
+              879,
+              90
+            ],
+            [
+              796,
+              174
+            ],
+            [
+              685,
+              269
+            ],
+            [
+              602,
+              359
+            ],
+            [
+              476,
+              479
+            ]
+          ],
+          [
+            [
+              892,
+              76
+            ],
+            [
+              781,
+              166
+            ],
+            [
+              666,
+              274
+            ],
+            [
+              561,
+              372
+            ],
+            [
+              463,
+              453
+            ]
+          ],
+          [
+            [
+              879,
+              66
+            ],
+            [
+              741,
+              178
+            ],
+            [
+              657,
+              252
+            ],
+            [
+              533,
+              343
+            ],
+            [
+              441,
+              433
+            ]
+          ]
+        ],
+        "fresh_counts": [
+          [
+            [
+              922,
+              54
+            ],
+            [
+              810,
+              168
+            ],
+            [
+              709,
+              265
+            ],
+            [
+              619,
+              364
+            ],
+            [
+              510,
+              468
+            ]
+          ],
+          [
+            [
+              898,
+              68
+            ],
+            [
+              786,
+              173
+            ],
+            [
+              682,
+              279
+            ],
+            [
+              576,
+              386
+            ],
+            [
+              464,
+              496
+            ]
+          ],
+          [
+            [
+              886,
+              79
+            ],
+            [
+              789,
+              164
+            ],
+            [
+              662,
+              269
+            ],
+            [
+              558,
+              359
+            ],
+            [
+              477,
+              453
+            ]
+          ],
+          [
+            [
+              865,
+              76
+            ],
+            [
+              753,
+              172
+            ],
+            [
+              622,
+              253
+            ],
+            [
+              552,
+              332
+            ],
+            [
+              426,
+              463
+            ]
+          ]
+        ],
+        "difference_fresh_minus_published": [
+          [
+            [
+              9,
+              -17
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              48,
+              -32
+            ],
+            [
+              40,
+              -35
+            ]
+          ],
+          [
+            [
+              19,
+              -22
+            ],
+            [
+              -10,
+              -1
+            ],
+            [
+              -3,
+              10
+            ],
+            [
+              -26,
+              27
+            ],
+            [
+              -12,
+              17
+            ]
+          ],
+          [
+            [
+              -6,
+              3
+            ],
+            [
+              8,
+              -2
+            ],
+            [
+              -4,
+              -5
+            ],
+            [
+              -3,
+              -13
+            ],
+            [
+              14,
+              0
+            ]
+          ],
+          [
+            [
+              -14,
+              10
+            ],
+            [
+              12,
+              -6
+            ],
+            [
+              -35,
+              1
+            ],
+            [
+              19,
+              -11
+            ],
+            [
+              -15,
+              30
+            ]
+          ]
+        ],
+        "mean_collection_efficiency_fresh": [
+          [
+            0.976,
+            0.978,
+            0.974,
+            0.983,
+            0.978
+          ],
+          [
+            0.966,
+            0.959,
+            0.961,
+            0.962,
+            0.96
+          ],
+          [
+            0.965,
+            0.953,
+            0.931,
+            0.917,
+            0.93
+          ],
+          [
+            0.941,
+            0.925,
+            0.875,
+            0.884,
+            0.889
+          ]
+        ],
+        "mean_collection_efficiency_published": [
+          [
+            0.984,
+            0.974,
+            0.975,
+            0.967,
+            0.973
+          ],
+          [
+            0.969,
+            0.97,
+            0.954,
+            0.961,
+            0.955
+          ],
+          [
+            0.968,
+            0.947,
+            0.94,
+            0.933,
+            0.916
+          ],
+          [
+            0.945,
+            0.919,
+            0.909,
+            0.876,
+            0.874
+          ]
+        ],
+        "mean_abs_efficiency_difference": 0.008800000000000002,
+        "max_abs_indicative_z": 2.1686004288862955,
+        "pass": true,
+        "note": "Fresh seeded realization; exact byte/count equality is not expected. z uses binomial variance of two independent n=1000 samples and is indicative."
+      }
+    },
+    "Fig. 6": {
+      "generated": "outputs\\BkgAndSignal_film.pdf",
+      "reference": "reference_figures/BkgAndSignal_film.pdf",
+      "pass": true,
+      "notes": [],
+      "generated_bytes": 24217,
+      "generated_sha256": "b19f6bc1a883d96a08092e7ce1a53cda94847a38dcecb4072545f1b7be7f2400",
+      "generated_pages": 1,
+      "reference_bytes": 24217,
+      "reference_sha256": "562271c7d02f6af66150f387582eccda736e08e6a26232aef2f2bdedf2da93a4",
+      "reference_pages": 1,
+      "byte_identical": false,
+      "numerical_check": {
+        "ntotalBkg": {
+          "SiO2": 26,
+          "SiN": 46
+        },
+        "sigma_TLS_eV": {
+          "SiO2": 5.380476000689967e-05,
+          "SiN": 8.7604356129346e-05
+        },
+        "pass": true
+      }
+    },
+    "Fig. 7": {
+      "generated": "outputs\\double_well_annotated_midpoint.pdf",
+      "reference": "reference_figures/double_well_annotated_midpoint.pdf",
+      "pass": true,
+      "notes": [],
+      "generated_bytes": 7432,
+      "generated_sha256": "3f767f450c88d7454fcaf1b41faaa713c3425991e42f7c0feac6ec41519d55fb",
+      "generated_pages": 1,
+      "reference_bytes": 101915,
+      "reference_sha256": "ac503e5fa03159013ce3bbab993c1797b7113bca9ebc6f6a591d2b06ea7cda92",
+      "reference_pages": 1,
+      "byte_identical": false
+    },
+    "Fig. 8": {
+      "generated": "outputs\\V_vs_tau_SiO2_Si3N4.pdf",
+      "reference": "reference_figures/V_vs_tau_SiO2_Si3N4.pdf",
+      "pass": true,
+      "notes": [],
+      "generated_bytes": 14401,
+      "generated_sha256": "bf793a0b8eedba9dbd373097efe0d604a3eb13a7d8a98a0cd4c96de8b87ed0fd",
+      "generated_pages": 1,
+      "reference_bytes": 132375,
+      "reference_sha256": "984b9402f3414ca24e2f8e176c3ebd73301b251aecfbc60526728d15909bcad8",
+      "reference_pages": 1,
+      "byte_identical": false,
+      "numerical_check": {
+        "grid_shapes": {
+          "SiO2_V_grid": [
+            200,
+            1000
+          ],
+          "Si3N4_V_grid": [
+            100,
+            1000
+          ]
+        },
+        "finite_positive_roots": {
+          "SiO2_V_grid": 200000,
+          "Si3N4_V_grid": 100000
+        },
+        "pass": true
+      }
+    },
+    "Fig. 9": {
+      "generated": "outputs\\Si3N4_relaxation_rates_wu_yu.pdf",
+      "reference": "reference_figures/Si3N4_relaxation_rates_wu_yu.pdf",
+      "pass": true,
+      "notes": [],
+      "generated_bytes": 25700,
+      "generated_sha256": "c759f25211e2562fa98a39e555e7936bc9ed8ecff588c73c1b92199c2812b8dc",
+      "generated_pages": 1,
+      "reference_bytes": 200414,
+      "reference_sha256": "1f89b36826dbf1fe534b7bc4a16ca61c364fa6d1c7e25973d43ff7e653dd0125",
+      "reference_pages": 1,
+      "byte_identical": false
+    },
+    "Fig. 10": {
+      "generated": "outputs\\Resolution_film.pdf",
+      "reference": "reference_figures/Resolution_film.pdf",
+      "pass": true,
+      "notes": [],
+      "generated_bytes": 21164,
+      "generated_sha256": "c16de6cac1b46852ac3cfb14d0f2c80720908f4ef16a6a993ea33c73569cb929",
+      "generated_pages": 1,
+      "reference_bytes": 21164,
+      "reference_sha256": "9a596c17b800eef24a31c386aca1dc5bdbf5ad59e25f9a7acc4241354a8e4222",
+      "reference_pages": 1,
+      "byte_identical": false,
+      "numerical_check": {
+        "log_available": false,
+        "expected_log_lines_present": null,
+        "pass": true
+      }
+    },
+    "Fig. 11": {
+      "generated": "outputs\\Sensitivity_film.pdf",
+      "reference": "reference_figures/Sensitivity_film.pdf",
+      "pass": true,
+      "notes": [],
+      "generated_bytes": 28971,
+      "generated_sha256": "0eafa299606ffdca1472a09a6f943a99b2c3f811f0d94e2e03e01800c2b3660c",
+      "generated_pages": 1,
+      "reference_bytes": 28971,
+      "reference_sha256": "451e8c8eb3cd87b60d59d67e3a44f9108c5bdc43eb4750849d5c9e665e4ecaa6",
+      "reference_pages": 1,
+      "byte_identical": false,
+      "numerical_check": {
+        "log_available": false,
+        "expected_log_lines_present": null,
+        "pass": true
+      }
+    }
+  },
+  "all_pass": true,
+  "generated_manifest": {
+    "outputs\\BkgAndSignal_film.pdf": {
+      "bytes": 24217,
+      "sha256": "b19f6bc1a883d96a08092e7ce1a53cda94847a38dcecb4072545f1b7be7f2400"
+    },
+    "outputs\\BkgAndSignal_film.png": {
+      "bytes": 125094,
+      "sha256": "79189edaa1b73656f191aa118c129d5e5470692253ec27b69b7eee7fc619fd5b"
+    },
+    "outputs\\double_well_annotated_midpoint.pdf": {
+      "bytes": 7432,
+      "sha256": "3f767f450c88d7454fcaf1b41faaa713c3425991e42f7c0feac6ec41519d55fb"
+    },
+    "outputs\\double_well_annotated_midpoint.png": {
+      "bytes": 30717,
+      "sha256": "4d1080b5c380326dbaa62e8ff4c4390184d642c07028bacb9bea2bff0c3fe9e8"
+    },
+    "outputs\\fig05_simulation_metadata.json": {
+      "bytes": 1603,
+      "sha256": "eb140b6413096cb1c07024ec93e28860b1adce794681b99335680f6e38323ba4"
+    },
+    "outputs\\fig08_tls_lifetime_contours_grids.npz": {
+      "bytes": 2255140,
+      "sha256": "a5372940d2e55b05cca44fe31f6515d90804572474724786ce0f3b6b975b212d"
+    },
+    "outputs\\Resolution_film.pdf": {
+      "bytes": 21164,
+      "sha256": "c16de6cac1b46852ac3cfb14d0f2c80720908f4ef16a6a993ea33c73569cb929"
+    },
+    "outputs\\Resolution_film.png": {
+      "bytes": 70692,
+      "sha256": "199fb725ac9918a26ed81dac0774c47fb055c1140a3f1248593c57b030d9cef2"
+    },
+    "outputs\\Sensitivity_film.pdf": {
+      "bytes": 28971,
+      "sha256": "0eafa299606ffdca1472a09a6f943a99b2c3f811f0d94e2e03e01800c2b3660c"
+    },
+    "outputs\\Sensitivity_film.png": {
+      "bytes": 107092,
+      "sha256": "0950c54b572b05877b320aa167c6a29918243534db0fcf97ba346aa3e30441d6"
+    },
+    "outputs\\sensitivity_v32_SiN.csv": {
+      "bytes": 8342,
+      "sha256": "c72d96e6c1821d659e8c59fe2c91ce60e88e4a618bb8898e732ff857a9daa2ef"
+    },
+    "outputs\\sensitivity_v32_SiO2.csv": {
+      "bytes": 7008,
+      "sha256": "7284fe849947806d656bc492600c23ca9b0992ffdd968d13d38bdbfe0e8ae282"
+    },
+    "outputs\\Si3N4_relaxation_rates_wu_yu.pdf": {
+      "bytes": 25700,
+      "sha256": "c759f25211e2562fa98a39e555e7936bc9ed8ecff588c73c1b92199c2812b8dc"
+    },
+    "outputs\\Si3N4_relaxation_rates_wu_yu.png": {
+      "bytes": 116187,
+      "sha256": "6d2c1f4572a405efedb50ae558ec9eb94cdb30fd5aa4cc54836320c2a26180a4"
+    },
+    "outputs\\SiO2_characteristic_timescales_L1mm.pdf": {
+      "bytes": 26003,
+      "sha256": "e768aaa574d3277e00d56e47b7d7e4ffc55d5e1430fa50d68293294ec06d9c3e"
+    },
+    "outputs\\SiO2_characteristic_timescales_L1mm.png": {
+      "bytes": 96835,
+      "sha256": "c7b046e37eb6fb280bff05d70ff58440c61d55fd3e093fce2157db7f5796c565"
+    },
+    "outputs\\strip_length.pdf": {
+      "bytes": 13125,
+      "sha256": "ffa0c18499643361962311a1b38dc4518f557577601d973453fed75089f73b15"
+    },
+    "outputs\\strip_length.png": {
+      "bytes": 94493,
+      "sha256": "3f11ea8d888b240b4362eeaeb30b3ad13f46d4c6e33770253b82815140073bde"
+    },
+    "outputs\\strip_length_simulation_results.csv": {
+      "bytes": 956,
+      "sha256": "dfdc9f9ca4e8556307d71513ac9852c024b1b899d0c7eac89afa9df366211568"
+    },
+    "outputs\\strip_length_simulation_signals.npz": {
+      "bytes": 1162,
+      "sha256": "86614236a5f999eaf46b987ee6b1c6ee97337a0504e2253193cfc0ccfde02cdb"
+    },
+    "outputs\\thin_film_correction.pdf": {
+      "bytes": 21084,
+      "sha256": "cd9b61ed1ec3f8f18a7179d2031da12e2d0b1adddfe9f87bd0ff239a618708ee"
+    },
+    "outputs\\thin_film_correction.png": {
+      "bytes": 41202,
+      "sha256": "0e0c0c12be3ac78fc8c71744eff5d78d6cfc312ae57eb0ff4fb660f0dc073acd"
+    },
+    "outputs\\tls_crossings.json": {
+      "bytes": 340,
+      "sha256": "cea3cdb92d59556f80c44d4c3d11f9526f4e71d8c40422286922e0235476001c"
+    },
+    "outputs\\V_vs_tau_SiO2_Si3N4.pdf": {
+      "bytes": 14401,
+      "sha256": "bf793a0b8eedba9dbd373097efe0d604a3eb13a7d8a98a0cd4c96de8b87ed0fd"
+    },
+    "outputs\\V_vs_tau_SiO2_Si3N4.png": {
+      "bytes": 43578,
+      "sha256": "10912d13a9d5212a9f4a986a142403e9db181e4bef31bc4e58831f72cb32d281"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "seed": 20260707,
+  "materials": {
+    "SiN": {
+      "tag": "SiN",
+      "seconds": 269.58517694473267,
+      "nreal": 300,
+      "ntotalBkg": 46,
+      "n_patch": 0,
+      "exposure": 3.65e-07
+    }
+  },
+  "total_seconds": 273.89156460762024
+}

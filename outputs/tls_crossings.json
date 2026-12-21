@@ -1,0 +1,14 @@
+{
+  "sio2_floor_crossing_meV": 8.020689052120137,
+  "sin_floor_crossing_meV": 78.61382730714455,
+  "sin_tls_cut_eV": 0.07861382730714454,
+  "sio2_last_plotted_eV": 0.7943282347242432,
+  "ntotalBkg": {
+    "SiO2": 26,
+    "SiN": 46
+  },
+  "sigma_TLS_eV": {
+    "SiO2": 5.380476000689967e-05,
+    "SiN": 8.7604356129346e-05
+  }
+}
